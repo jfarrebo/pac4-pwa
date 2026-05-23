@@ -1,0 +1,88 @@
+{
+  "configVersion": 1,
+  "timestamp": 1779537670884,
+  "index": "/pac4-pwa/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/pac4-pwa/favicon.ico",
+        "/pac4-pwa/index.html",
+        "/pac4-pwa/main-LEO767JY.js",
+        "/pac4-pwa/manifest.webmanifest",
+        "/pac4-pwa/polyfills-5CFQRCPP.js",
+        "/pac4-pwa/styles-Y57KAJ43.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [],
+      "patterns": []
+    },
+    {
+      "name": "artic-images",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [],
+      "patterns": [
+        "https:\\/\\/www\\.artic\\.edu\\/iiif\\/2\\/.*"
+      ]
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "artworks-api",
+      "patterns": [
+        "https:\\/\\/api\\.artic\\.edu\\/api\\/v1\\/.*"
+      ],
+      "strategy": "performance",
+      "maxSize": 100,
+      "maxAge": 86400000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    }
+  ],
+  "hashTable": {
+    "/pac4-pwa/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/pac4-pwa/index.html": "1f2b6b3ab4cb8b73e48d84b299e3df5c6d1953f9",
+    "/pac4-pwa/main-LEO767JY.js": "0c26b1c3c37baa8aeb74bc13a1dc6da0c5e30c6a",
+    "/pac4-pwa/manifest.webmanifest": "53f504537dc5c88d76fa46a4bf0d50bd99f5cd98",
+    "/pac4-pwa/polyfills-5CFQRCPP.js": "f2241e9a25858f895ce299d15f6f22e849e2fd72",
+    "/pac4-pwa/styles-Y57KAJ43.css": "fa5a33ef03169d4e663e8079e10b5436fcd432e4"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
